@@ -1,12 +1,39 @@
 {
   "schemaVersion": 2,
   "month": "2026-11",
-  "updatedAt": "2026-11-29T10:37:14.640711+00:00",
+  "updatedAt": "2026-11-30T11:50:15.255840+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "pw83vg3mW-4",
+      "title": "떡이 왜 이렇게 커? 🗣️야 너나 잘해!!! 우당탕탕 교실 대소동! 릴레이 과일 찹쌀떡 & 무궁화꽃이 피었습니다 🏫수능 특집🏫 대환장 배꼽빠지高 | 둘셋하투하 EP.9",
+      "type": "youtube",
+      "published": "2026-11-30T11:00:09+00:00",
+      "url": "https://www.youtube.com/watch?v=pw83vg3mW-4",
+      "thumbnail": "https://img.youtube.com/vi/pw83vg3mW-4/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "Go_sDOGHseI",
+      "title": "1 더하기 1은? #Hearts2Hearts #하츠투하츠 #H2H #A_NA #IAN",
+      "type": "youtube",
+      "published": "2026-11-30T10:00:18+00:00",
+      "url": "https://www.youtube.com/watch?v=Go_sDOGHseI",
+      "thumbnail": "https://img.youtube.com/vi/Go_sDOGHseI/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "fBXu9uERsHY",
+      "title": "뿌리지마앙 #Hearts2Hearts #하츠투하츠 #CARMEN #JIWOO #YUHA",
+      "type": "youtube",
+      "published": "2026-11-29T12:30:04+00:00",
+      "url": "https://www.youtube.com/watch?v=fBXu9uERsHY",
+      "thumbnail": "https://img.youtube.com/vi/fBXu9uERsHY/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "dpbw2HRgO4M",
       "title": "미안이제곶감라고하면단감?지금이게몇시야홍시야연시야미안이제곶감라고하면단감?지금이게몇시야홍시야연시야괜찮으세요손? #Hearts2Hearts #하츠투하츠 #H2H #YUHA #YE_ON",
