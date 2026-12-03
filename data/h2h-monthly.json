@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-01T19:31:14.268684+00:00",
+  "updatedAt": "2026-12-03T00:40:24.250405+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "5mekJMacf1w",
+      "title": "아ㅋㅋ 되고 싶다고 #Hearts2Hearts #하츠투하츠 #JUUN #A_NA #IAN",
+      "type": "youtube",
+      "published": "2026-12-02T10:30:01+00:00",
+      "url": "https://www.youtube.com/watch?v=5mekJMacf1w",
+      "thumbnail": "https://img.youtube.com/vi/5mekJMacf1w/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "wvYkwsJSrXI",
       "title": "just a little emo #Hearts2Hearts #하츠투하츠 #H2H #STELLA #YE_ON",
