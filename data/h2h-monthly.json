@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-04T03:19:20.948051+00:00",
+  "updatedAt": "2026-12-05T10:53:15.739995+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "XnbknuMsN54",
+      "title": "LOOK. #Hearts2Hearts #하츠투하츠 #H2H #JIWOO #지우",
+      "type": "youtube",
+      "published": "2026-12-04T09:30:07+00:00",
+      "url": "https://www.youtube.com/watch?v=XnbknuMsN54",
+      "thumbnail": "https://img.youtube.com/vi/XnbknuMsN54/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "UMecIfNn8PI",
       "title": "[vlog] 부모님과 교토 여행 브이로그✈️ | 말차 카페와 파인 다이닝・헬스 유산소 루틴・본가에서 사촌 언니들과 어릴 적 썰 풀기🏡 | Twinkle Little STELLA",
