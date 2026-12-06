@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-05T10:53:15.739995+00:00",
+  "updatedAt": "2026-12-06T10:32:15.927568+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "eCoFnUeAo_8",
+      "title": "고마워요 하츄 #Hearts2Hearts #하츠투하츠 #H2H #AAA #AAA2026",
+      "type": "youtube",
+      "published": "2026-12-06T03:30:26+00:00",
+      "url": "https://www.youtube.com/watch?v=eCoFnUeAo_8",
+      "thumbnail": "https://img.youtube.com/vi/eCoFnUeAo_8/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "XnbknuMsN54",
       "title": "LOOK. #Hearts2Hearts #하츠투하츠 #H2H #JIWOO #지우",
