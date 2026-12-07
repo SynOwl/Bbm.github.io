@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-06T10:32:15.927568+00:00",
+  "updatedAt": "2026-12-07T11:44:24.684135+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "gQnB2BABrqI",
+      "title": "[vlog] 인생 첫 발리 가족여행! (w.르멘핑) 🥥🌴| 달밤의 수영 ・ 시푸드 레스토랑 ・ 옥수수 굽기 ・ 워터 스포츠 ・ 셀프 메이크업 ・ 본가 룸투어 | 이안에 너 있다",
+      "type": "youtube",
+      "published": "2026-12-07T11:00:35+00:00",
+      "url": "https://www.youtube.com/watch?v=gQnB2BABrqI",
+      "thumbnail": "https://img.youtube.com/vi/gQnB2BABrqI/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "8ILdIH87JnM",
+      "title": "산타 탱 #Hearts2Hearts #H2H #LemonTang #YE_ON #예온",
+      "type": "youtube",
+      "published": "2026-12-06T11:30:02+00:00",
+      "url": "https://www.youtube.com/watch?v=8ILdIH87JnM",
+      "thumbnail": "https://img.youtube.com/vi/8ILdIH87JnM/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "eCoFnUeAo_8",
       "title": "고마워요 하츄 #Hearts2Hearts #하츠투하츠 #H2H #AAA #AAA2026",
