@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-10T16:57:50.315907+00:00",
+  "updatedAt": "2026-12-11T18:21:59.131238+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "eNX_B-FJ3wI",
+      "title": "우린 무슨 사이다? 사랑하는 사이다 (´∀｀*)ゞ | Hearts2Hearts 하츠투하츠 칠성사이다 RICH AD BH2ND",
+      "type": "youtube",
+      "published": "2026-12-11T11:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=eNX_B-FJ3wI",
+      "thumbnail": "https://img.youtube.com/vi/eNX_B-FJ3wI/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "BtvgjCGeC1g",
+      "title": "love me? #Hearts2Hearts #하츠투하츠 #H2H #IAN #이안",
+      "type": "youtube",
+      "published": "2026-12-11T09:30:05+00:00",
+      "url": "https://www.youtube.com/watch?v=BtvgjCGeC1g",
+      "thumbnail": "https://img.youtube.com/vi/BtvgjCGeC1g/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "gQnB2BABrqI",
       "title": "[vlog] 인생 첫 발리 가족여행! (w.르멘핑) 🥥🌴| 달밤의 수영 ・ 시푸드 레스토랑 ・ 옥수수 굽기 ・ 워터 스포츠 ・ 셀프 메이크업 ・ 본가 룸투어 | 이안에 너 있다",
