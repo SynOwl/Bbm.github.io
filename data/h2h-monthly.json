@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:11:07.433365+00:00",
+  "updatedAt": "2026-12-14T17:40:02.022942+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "2SlUGjVzG9g",
+      "title": "가보자고 #Hearts2Hearts #하츠투하츠 #H2H #STELLA #A_NA",
+      "type": "youtube",
+      "published": "2026-12-14T12:30:06+00:00",
+      "url": "https://www.youtube.com/watch?v=2SlUGjVzG9g",
+      "thumbnail": "https://img.youtube.com/vi/2SlUGjVzG9g/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "V3BmzW-O4nI",
+      "title": "나도해볼래 #Hearts2Hearts #하츠투하츠 #H2H #CARMEN #YUHA",
+      "type": "youtube",
+      "published": "2026-12-14T08:30:16+00:00",
+      "url": "https://www.youtube.com/watch?v=V3BmzW-O4nI",
+      "thumbnail": "https://img.youtube.com/vi/V3BmzW-O4nI/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "gze0psDlOmM",
       "title": "RUDE 못 해요🥺#Hearts2Hearts #H2H #RUDE! #TWICE #NAYEON @TWICE @IM_NAYEON_0922",
