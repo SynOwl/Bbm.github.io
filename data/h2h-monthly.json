@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-14T17:40:02.022942+00:00",
+  "updatedAt": "2026-12-15T21:50:08.173557+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "2av3kGMDjTE",
+      "title": "rhythm and me #Hearts2Hearts #하츠투하츠 #H2H #JUUN #주은",
+      "type": "youtube",
+      "published": "2026-12-15T08:30:06+00:00",
+      "url": "https://www.youtube.com/watch?v=2av3kGMDjTE",
+      "thumbnail": "https://img.youtube.com/vi/2av3kGMDjTE/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "2SlUGjVzG9g",
       "title": "가보자고 #Hearts2Hearts #하츠투하츠 #H2H #STELLA #A_NA",
