@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-17T08:35:20.856464+00:00",
+  "updatedAt": "2026-12-18T08:27:36.462809+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "YvL3RPYn270",
+      "title": "wild wild #Hearts2Hearts #하츠투하츠 #H2H #IAN #이안",
+      "type": "youtube",
+      "published": "2026-12-17T10:30:29+00:00",
+      "url": "https://www.youtube.com/watch?v=YvL3RPYn270",
+      "thumbnail": "https://img.youtube.com/vi/YvL3RPYn270/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "oOUo8eCch0k",
+      "title": "good girls #Hearts2Hearts #하츠투하츠#JIWOO #YUHA #STELLA",
+      "type": "youtube",
+      "published": "2026-12-17T08:30:38+00:00",
+      "url": "https://www.youtube.com/watch?v=oOUo8eCch0k",
+      "thumbnail": "https://img.youtube.com/vi/oOUo8eCch0k/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "9V3TK7kWDaY",
       "title": "오빠 왔다 #Hearts2Hearts #H2H #SuperJuniorDnE @SUPERJUNIORDnE #DONGHAE #EUNHYUK",
