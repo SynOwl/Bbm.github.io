@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-18T08:27:36.462809+00:00",
+  "updatedAt": "2026-12-19T08:04:43.587279+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "9crdDF_kBXg",
+      "title": "we know ball #Hearts2Hearts #H2H #JIWOO #YUHA #JUUN",
+      "type": "youtube",
+      "published": "2026-12-19T04:30:07+00:00",
+      "url": "https://www.youtube.com/watch?v=9crdDF_kBXg",
+      "thumbnail": "https://img.youtube.com/vi/9crdDF_kBXg/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "YvL3RPYn270",
       "title": "wild wild #Hearts2Hearts #하츠투하츠 #H2H #IAN #이안",
