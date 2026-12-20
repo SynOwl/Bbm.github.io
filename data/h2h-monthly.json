@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-19T08:04:43.587279+00:00",
+  "updatedAt": "2026-12-20T08:21:52.829472+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "onGpL_2ix7w",
+      "title": "저는 공부를 아주 잘합니다 2 더하기 2는… 4! ദ്ദി(˵ •̀ ᴗ - ˵ ) | Hearts2Hearts 하츠투하츠 2026 KGMA BH2ND",
+      "type": "youtube",
+      "published": "2026-12-19T11:00:28+00:00",
+      "url": "https://www.youtube.com/watch?v=onGpL_2ix7w",
+      "thumbnail": "https://img.youtube.com/vi/onGpL_2ix7w/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "9crdDF_kBXg",
       "title": "we know ball #Hearts2Hearts #H2H #JIWOO #YUHA #JUUN",
