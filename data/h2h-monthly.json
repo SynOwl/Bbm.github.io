@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-20T08:21:52.829472+00:00",
+  "updatedAt": "2026-12-21T09:08:10.004257+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "ZMolm9SQmNo",
+      "title": "tear drop says.. #Hearts2Hearts #하츠투하츠 #H2H #CARMEN #카르멘",
+      "type": "youtube",
+      "published": "2026-12-21T08:30:33+00:00",
+      "url": "https://www.youtube.com/watch?v=ZMolm9SQmNo",
+      "thumbnail": "https://img.youtube.com/vi/ZMolm9SQmNo/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "onGpL_2ix7w",
       "title": "저는 공부를 아주 잘합니다 2 더하기 2는… 4! ദ്ദി(˵ •̀ ᴗ - ˵ ) | Hearts2Hearts 하츠투하츠 2026 KGMA BH2ND",
