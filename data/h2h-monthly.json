@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-21T09:08:10.004257+00:00",
+  "updatedAt": "2026-12-22T09:08:16.198727+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "GIPZWG_CU4o",
+      "title": "뀨웅? #Hearts2Hearts #H2H #YUHA #A_NA #YE_ON",
+      "type": "youtube",
+      "published": "2026-12-22T09:00:00+00:00",
+      "url": "https://www.youtube.com/watch?v=GIPZWG_CU4o",
+      "thumbnail": "https://img.youtube.com/vi/GIPZWG_CU4o/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "jKuWCa2qSq8",
+      "title": "is this giving deja vu? #Hearts2Hearts #하츠투하츠 #H2H #STELLA #JUUN",
+      "type": "youtube",
+      "published": "2026-12-21T12:30:08+00:00",
+      "url": "https://www.youtube.com/watch?v=jKuWCa2qSq8",
+      "thumbnail": "https://img.youtube.com/vi/jKuWCa2qSq8/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "ZMolm9SQmNo",
       "title": "tear drop says.. #Hearts2Hearts #하츠투하츠 #H2H #CARMEN #카르멘",
