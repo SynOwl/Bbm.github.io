@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-22T09:08:16.198727+00:00",
+  "updatedAt": "2026-12-23T08:53:23.047038+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "469iHrAp5_I",
+      "title": "저희랑 뉴욕 투어를 한 번 해보실래요? ｡.•*¨✈ | Hearts2Hearts 하츠투하츠 in New York BH2ND #1",
+      "type": "youtube",
+      "published": "2026-12-22T11:00:09+00:00",
+      "url": "https://www.youtube.com/watch?v=469iHrAp5_I",
+      "thumbnail": "https://img.youtube.com/vi/469iHrAp5_I/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "GIPZWG_CU4o",
       "title": "뀨웅? #Hearts2Hearts #H2H #YUHA #A_NA #YE_ON",
