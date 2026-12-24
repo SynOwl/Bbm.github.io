@@ -1,12 +1,48 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-23T08:53:23.047038+00:00",
+  "updatedAt": "2026-12-24T08:58:50.593767+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "hTLvJHmlCwA",
+      "title": "no need for ornaments #Hearts2Hearts #하츠투하츠 #H2H",
+      "type": "youtube",
+      "published": "2026-12-23T15:00:07+00:00",
+      "url": "https://www.youtube.com/watch?v=hTLvJHmlCwA",
+      "thumbnail": "https://img.youtube.com/vi/hTLvJHmlCwA/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "eVUeInpsRJI",
+      "title": "이건 우리의 몇 번째 겨울일까 #Hearts2Hearts #하츠투하츠 #H2H #JIWOO #YUHA",
+      "type": "youtube",
+      "published": "2026-12-23T13:30:26+00:00",
+      "url": "https://www.youtube.com/watch?v=eVUeInpsRJI",
+      "thumbnail": "https://img.youtube.com/vi/eVUeInpsRJI/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "Z-Or3_HMPZY",
+      "title": "조금 엉뚱해도 좋아 그게 우리 같아 #Hearts2Hearts #하츠투하츠 #H2H",
+      "type": "youtube",
+      "published": "2026-12-23T13:00:21+00:00",
+      "url": "https://www.youtube.com/watch?v=Z-Or3_HMPZY",
+      "thumbnail": "https://img.youtube.com/vi/Z-Or3_HMPZY/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "LVesxcZvPI8",
+      "title": "vibes #Hearts2Hearts #H2H #JIWOO #STELLA #IAN",
+      "type": "youtube",
+      "published": "2026-12-23T10:30:08+00:00",
+      "url": "https://www.youtube.com/watch?v=LVesxcZvPI8",
+      "thumbnail": "https://img.youtube.com/vi/LVesxcZvPI8/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "469iHrAp5_I",
       "title": "저희랑 뉴욕 투어를 한 번 해보실래요? ｡.•*¨✈ | Hearts2Hearts 하츠투하츠 in New York BH2ND #1",
