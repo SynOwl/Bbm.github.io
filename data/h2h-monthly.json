@@ -1,12 +1,57 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-24T08:58:50.593767+00:00",
+  "updatedAt": "2026-12-25T09:10:47.465559+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "IcwoSyhBrLg",
+      "title": "호호호! 메리 크리스마스🎅 여긴 어디~? 유니버셜 스튜디오 재팬!🎢 | Advent Hearts Map🎄🎁",
+      "type": "youtube",
+      "published": "2026-12-25T03:25:02+00:00",
+      "url": "https://www.youtube.com/watch?v=IcwoSyhBrLg",
+      "thumbnail": "https://img.youtube.com/vi/IcwoSyhBrLg/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "FhMe-t0Yo0Q",
+      "title": "너 지금 위험해ㅋ #Hearts2Hearts #하츠투하츠 #H2H",
+      "type": "youtube",
+      "published": "2026-12-24T12:00:31+00:00",
+      "url": "https://www.youtube.com/watch?v=FhMe-t0Yo0Q",
+      "thumbnail": "https://img.youtube.com/vi/FhMe-t0Yo0Q/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "5lHk0c2aJns",
+      "title": "그녀를 넘본다면 우릴 먼저 넘어봐 #Hearts2Hearts #하츠투하츠 #H2H",
+      "type": "youtube",
+      "published": "2026-12-24T11:10:23+00:00",
+      "url": "https://www.youtube.com/watch?v=5lHk0c2aJns",
+      "thumbnail": "https://img.youtube.com/vi/5lHk0c2aJns/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "qWO-yzgNjkQ",
+      "title": "Hearts2Hearts 하츠투하츠 '으르렁 (Growl)' Dance Practice (Original Song by EXO)",
+      "type": "youtube",
+      "published": "2026-12-24T11:00:21+00:00",
+      "url": "https://www.youtube.com/watch?v=qWO-yzgNjkQ",
+      "thumbnail": "https://img.youtube.com/vi/qWO-yzgNjkQ/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "Y0LGL6lJD1I",
+      "title": "Hearts2Hearts 하츠투하츠 'Intro + RUDE! + Dance Break (2026 SBS 가요대전 Ver.)' Performance Practice",
+      "type": "youtube",
+      "published": "2026-12-24T11:00:14+00:00",
+      "url": "https://www.youtube.com/watch?v=Y0LGL6lJD1I",
+      "thumbnail": "https://img.youtube.com/vi/Y0LGL6lJD1I/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "hTLvJHmlCwA",
       "title": "no need for ornaments #Hearts2Hearts #하츠투하츠 #H2H",
