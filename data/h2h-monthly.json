@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-25T09:10:47.465559+00:00",
+  "updatedAt": "2026-12-26T08:47:06.704833+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "BP0DsGzXTWI",
+      "title": "so dont call me #Hearts2Hearts #H2H #CARMEN #YUHA #YE_ON",
+      "type": "youtube",
+      "published": "2026-12-26T08:00:14+00:00",
+      "url": "https://www.youtube.com/watch?v=BP0DsGzXTWI",
+      "thumbnail": "https://img.youtube.com/vi/BP0DsGzXTWI/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "vRJkHtD78ow",
+      "title": "물러서지 않으면 다쳐도 몰라 #Hearts2Hearts #하츠투하츠 #H2H #EXO #KAI @weareoneEXO",
+      "type": "youtube",
+      "published": "2026-12-25T12:51:05+00:00",
+      "url": "https://www.youtube.com/watch?v=vRJkHtD78ow",
+      "thumbnail": "https://img.youtube.com/vi/vRJkHtD78ow/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "IcwoSyhBrLg",
       "title": "호호호! 메리 크리스마스🎅 여긴 어디~? 유니버셜 스튜디오 재팬!🎢 | Advent Hearts Map🎄🎁",
