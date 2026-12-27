@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-26T08:47:06.704833+00:00",
+  "updatedAt": "2026-12-27T08:58:35.510331+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "BTWLoqwDKDU",
+      "title": "the year has been sooooo RUDE!  #Hearts2Hearts #하츠투하츠 #H2H #STELLA #스텔라",
+      "type": "youtube",
+      "published": "2026-12-26T10:30:34+00:00",
+      "url": "https://www.youtube.com/watch?v=BTWLoqwDKDU",
+      "thumbnail": "https://img.youtube.com/vi/BTWLoqwDKDU/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "BP0DsGzXTWI",
       "title": "so dont call me #Hearts2Hearts #H2H #CARMEN #YUHA #YE_ON",
