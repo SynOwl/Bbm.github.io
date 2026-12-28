@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-27T08:58:35.510331+00:00",
+  "updatedAt": "2026-12-28T09:57:01.864748+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "m-Gv1UJ-BJA",
+      "title": "웃음 교수님들이 펼치는 자컨 평론! 통편집 썰부터 감사패 수여식까지! 최초 수상 거부(?) 사태 일어난 🏆연말 결산 포럼 : 자컨의 밤🏆 | 둘셋하투하 EP.10",
+      "type": "youtube",
+      "published": "2026-12-28T05:44:54+00:00",
+      "url": "https://www.youtube.com/watch?v=m-Gv1UJ-BJA",
+      "thumbnail": "https://img.youtube.com/vi/m-Gv1UJ-BJA/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "wOuw818KBDo",
+      "title": "only one? #Hearts2Hearts #하츠투하츠 #H2H",
+      "type": "youtube",
+      "published": "2026-12-27T10:30:26+00:00",
+      "url": "https://www.youtube.com/watch?v=wOuw818KBDo",
+      "thumbnail": "https://img.youtube.com/vi/wOuw818KBDo/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "BTWLoqwDKDU",
       "title": "the year has been sooooo RUDE!  #Hearts2Hearts #하츠투하츠 #H2H #STELLA #스텔라",
