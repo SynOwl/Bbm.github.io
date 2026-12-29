@@ -1,17 +1,35 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-28T09:57:01.864748+00:00",
+  "updatedAt": "2026-12-29T09:44:09.477351+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
     {
+      "id": "1goep62WBv0",
+      "title": "clean sweep #Hearts2Hearts #하츠투하츠 #H2H",
+      "type": "youtube",
+      "published": "2026-12-28T13:30:14+00:00",
+      "url": "https://www.youtube.com/watch?v=1goep62WBv0",
+      "thumbnail": "https://img.youtube.com/vi/1goep62WBv0/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "loYfqKjxjSM",
+      "title": "no need to flex #Hearts2Hearts #하츠투하츠 #H2H",
+      "type": "youtube",
+      "published": "2026-12-28T12:30:29+00:00",
+      "url": "https://www.youtube.com/watch?v=loYfqKjxjSM",
+      "thumbnail": "https://img.youtube.com/vi/loYfqKjxjSM/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
       "id": "m-Gv1UJ-BJA",
       "title": "웃음 교수님들이 펼치는 자컨 평론! 통편집 썰부터 감사패 수여식까지! 최초 수상 거부(?) 사태 일어난 🏆연말 결산 포럼 : 자컨의 밤🏆 | 둘셋하투하 EP.10",
       "type": "youtube",
-      "published": "2026-12-28T05:44:54+00:00",
+      "published": "2026-12-28T11:00:06+00:00",
       "url": "https://www.youtube.com/watch?v=m-Gv1UJ-BJA",
       "thumbnail": "https://img.youtube.com/vi/m-Gv1UJ-BJA/hqdefault.jpg",
       "source": "youtube-official"
