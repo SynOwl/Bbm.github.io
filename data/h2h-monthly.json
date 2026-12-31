@@ -1,12 +1,21 @@
 {
   "schemaVersion": 2,
   "month": "2026-12",
-  "updatedAt": "2026-12-30T09:31:21.906492+00:00",
+  "updatedAt": "2026-12-31T09:34:59.879861+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "jqpnYZLRhh8",
+      "title": "나의 스물에게 #Hearts2Hearts #하츠투하츠 #H2H #YUHA #유하",
+      "type": "youtube",
+      "published": "2026-12-31T08:00:18+00:00",
+      "url": "https://www.youtube.com/watch?v=jqpnYZLRhh8",
+      "thumbnail": "https://img.youtube.com/vi/jqpnYZLRhh8/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "udC5qbHqduQ",
       "title": "더 당당하게 넌 #Hearts2Hearts #하츠투하츠 #H2H",
