@@ -1,12 +1,30 @@
 {
   "schemaVersion": 2,
   "month": "2027-01",
-  "updatedAt": "2027-01-01T09:54:56.423177+00:00",
+  "updatedAt": "2027-01-02T09:19:11.682421+00:00",
   "source": {
     "youtube": "https://www.youtube.com/@hearts2hearts.official"
   },
   "collectionPolicy": "All official YouTube uploads from the current month; previous month's collection is replaced.",
   "videos": [
+    {
+      "id": "jWgSjEPU-aI",
+      "title": "look who we got here #Hearts2Hearts #하츠투하츠 #H2H #LemonTang #BESTie",
+      "type": "youtube",
+      "published": "2027-01-02T04:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=jWgSjEPU-aI",
+      "thumbnail": "https://img.youtube.com/vi/jWgSjEPU-aI/hqdefault.jpg",
+      "source": "youtube-official"
+    },
+    {
+      "id": "XXCaBzmj2Rc",
+      "title": "우리 다컸나봐 #Hearts2Hearts #하츠투하츠 #H2H #JUUN #A_NA",
+      "type": "youtube",
+      "published": "2027-01-01T11:00:24+00:00",
+      "url": "https://www.youtube.com/watch?v=XXCaBzmj2Rc",
+      "thumbnail": "https://img.youtube.com/vi/XXCaBzmj2Rc/hqdefault.jpg",
+      "source": "youtube-official"
+    },
     {
       "id": "NuShb1wNpCg",
       "title": "and mine too #Hearts2Hearts #하츠투하츠 #H2H",
